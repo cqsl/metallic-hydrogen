@@ -1,0 +1,32 @@
+{
+  "mpack_filepath": "/capstor/scratch/cscs/dlinteau/static_hydrogen_twist_gpu/scratch/data_log_twist/static_hydrogen_N=54_d=3_rs=1.31_n-bf=2-mpnn-YiI_jastrow=Yij-ee-ep-pseudos_slater=yi-bloch-like-orbitals-s-bcc_twist-grid-size=1-n_chains=512-grid-n-max=0.mpack",
+  "mpack_base": "static_hydrogen_N=54_d=3_rs=1.31_n-bf=2-mpnn-YiI_jastrow=Yij-ee-ep-pseudos_slater=yi-bloch-like-orbitals-s-bcc_twist-grid-size=1-n_chains=512-grid-n-max=0",
+  "model_class": "BFYijJastrowPseudopotsBFyiSlaterBlochLikeOrbs",
+  "N_hydrogen": 54,
+  "rs": 1.31,
+  "L": 7.981761598847217,
+  "lattice_type": "bcc",
+  "n_chains": 65536,
+  "n_chains_per_device": 1024,
+  "n_samples": 131072,
+  "n_samples_per_device": 2048,
+  "n_sweeps": 32,
+  "n_discard_per_chain": 16,
+  "chunk_size": 2,
+  "initial_sigma": 0.05,
+  "target_acceptance": 0.5,
+  "n_backflow_iter": 2,
+  "grid_n_max": 0,
+  "twist_grid_size": 1,
+  "device_count": 64,
+  "local_device_count": 1,
+  "load_samples_pattern": "/capstor/scratch/cscs/dlinteau/static_hydrogen_twist_gpu/scratch/samples_twist/mc_samples_static_hydrogen_N=54_d=3_rs=1.31_n-bf=2-mpnn-YiI_jastrow=Yij-ee-ep-pseudos_slater=yi-bloch-like-orbitals-s-bcc_twist-grid-size=1-n_chains=512-grid-n-max=0_iter=*.npy",
+  "E/N": -0.5400859852093944,
+  "error/N": 2.8223498135337477e-05,
+  "variance/N": 0.004610700113030348,
+  "timings": {
+    "energy_evaluation": 82.32657098770142
+  },
+  "chain_variance_mean/N": 0.0017916981882010652,
+  "chain_variance_error/N": 0.00023706828665948567
+}
