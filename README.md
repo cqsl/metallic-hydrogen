@@ -1,14 +1,19 @@
 # Neural Wave Functions for High-Pressure Atomic Hydrogen 
 
-arXiv link:
+Reference
 ```
-@misc{linteau2025neuralwavefunctionshighpressure,
-      title={Neural Wave Functions for High-Pressure Atomic Hydrogen}, 
-      author={David Linteau and Saverio Moroni and Giuseppe Carleo and Markus Holzmann},
-      year={2025},
-      eprint={2504.07062},
-      archivePrefix={arXiv},
-      primaryClass={cond-mat.str-el},
-      url={https://arxiv.org/abs/2504.07062}, 
+@article{t72h-tkcx,
+  title = {Neural wave functions for high-pressure atomic hydrogen},
+  author = {Linteau, David and Moroni, Saverio and Carleo, Giuseppe and Holzmann, Markus},
+  journal = {Phys. Rev. Res.},
+  volume = {8},
+  issue = {2},
+  pages = {L022007},
+  numpages = {9},
+  year = {2026},
+  month = {Apr},
+  publisher = {American Physical Society},
+  doi = {10.1103/t72h-tkcx},
+  url = {https://link.aps.org/doi/10.1103/t72h-tkcx}
 }
 ```
